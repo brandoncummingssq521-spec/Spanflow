@@ -1,0 +1,10 @@
+/bin/
+/dist/
+/spanflow
+/spanflow.exe
+*.test
+*.out
+__pycache__/
+.venv/
+.env*
+.DS_Store
