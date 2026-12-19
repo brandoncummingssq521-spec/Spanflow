@@ -1,6 +1,6 @@
 # Spanflow
 
-[简体中文](README.zh-CN.md) · [Command reference](docs/commands.md) · [Benchmarks](docs/benchmarks.md)
+[Download v0.1.0 for Windows x64](https://github.com/brandoncummingssq521-spec/Spanflow/releases/download/v0.1.0/spanflow-0.1.0-windows-amd64.zip) · [简体中文](README.zh-CN.md) · [Commands](docs/commands.md) · [Benchmarks](docs/benchmarks.md)
 
 **Get the context you need from a local project in one command.** Spanflow groups matching lines, extracts Python definitions without importing the file, and summarizes diagnostics while keeping the raw report. Use it in a terminal, in CI, or with a coding agent such as Codex.
 
@@ -21,15 +21,15 @@ The JSON example prints `["demo",128]`. The second example returns two source ra
 
 ### Build from source
 
-Use Go 1.22 or later. Run from the directory containing go.mod.
+This release targets Windows x64. Use Go 1.22 or later. Run from the directory containing go.mod.
 
-~~~sh
+~~~powershell
 go test ./...
-go build -trimpath -o bin/spanflow .
-./bin/spanflow find normalize examples/app.py
+go build -trimpath -o bin/spanflow.exe .
+.\bin\spanflow.exe find normalize examples/app.py
 ~~~
 
-On Windows use `go build -trimpath -o bin/spanflow.exe .`. Use the binary by its absolute path from another project, or put its folder on your PATH yourself. No installation script changes your shell or Codex configuration.
+Use the binary by its absolute path from another project, or put its folder on your PATH yourself. No installation script changes your shell or Codex configuration.
 
 ## Nine commands
 
@@ -61,11 +61,11 @@ Most operations are read-only. Ruff reports may be written to the system temp di
 
 ## Verify or contribute
 
-~~~sh
+~~~powershell
 go vet ./...
 go test -count=1 ./...
-python tests/smoke.py ./bin/spanflow
-python tools/benchmark.py ./bin/spanflow --rounds 10
+python tests/smoke.py bin/spanflow.exe
+python tools/benchmark.py bin/spanflow.exe --rounds 10
 ~~~
 
-Use Python 3.11+ and adjust the executable name on Windows. Add `--full` to the smoke command to require Ruff and ffprobe. [Contributing](CONTRIBUTING.md) covers test scope, packaging and privacy. Source is offered under the [MIT license](LICENSE).
+Use Python 3.11+. Add `--full` to the smoke command to require Ruff and ffprobe. [Contributing](CONTRIBUTING.md) covers test scope, packaging and privacy. Source is offered under the [MIT license](LICENSE).

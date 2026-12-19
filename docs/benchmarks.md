@@ -6,7 +6,7 @@ From a source checkout with a built executable, run the following in PowerShell.
 python tools/benchmark.py bin/spanflow.exe --rounds 10
 ~~~
 
-On Unix use the name of your local binary. The benchmark needs Python 3.11+ and standard libraries only. It reads the public fixtures and source files in this repository. It does not need a model, a private notebook, or an API key.
+The benchmark needs Python 3.11+ and standard libraries only. It reads the public fixtures and source files in this repository. It does not need a model, a private notebook, or an API key.
 
 Each case warms up both paths once and alternates execution order. The harness times the child process through complete stdout capture. It checks the same 90 source lines against a Python reader with per-line numbering, then compares JSON values and a file hash against concise Python calls. The report includes every measured duration, medians, and stdout byte counts after normalizing line endings to LF.
 

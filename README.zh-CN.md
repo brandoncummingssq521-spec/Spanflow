@@ -1,6 +1,6 @@
 # Spanflow
 
-[English](README.md) · [完整命令说明](docs/commands.md) · [复测方法](docs/benchmarks.md)
+[下载 Windows x64 便携版 v0.1.0](https://github.com/brandoncummingssq521-spec/Spanflow/releases/download/v0.1.0/spanflow-0.1.0-windows-amd64.zip) · [English](README.md) · [完整命令说明](docs/commands.md) · [复测方法](docs/benchmarks.md)
 
 一个给终端和编程助手使用的本地命令行工具。一次读取多个源码区间、定位命中行、提取 Python 定义，或者只返回需要的 JSON 字段。无需账号、常驻服务或模型接口。
 
@@ -27,7 +27,7 @@ go build -trimpath -o bin/spanflow.exe .
 python tests/smoke.py bin/spanflow.exe
 ~~~
 
-macOS 和 Linux 也可以构建，在命令中将输出文件名改为 bin/spanflow。测试脚本需要 Python 3.11+。指定已有解释器时将环境变量 `SPANFLOW_PYTHON` 设为可执行文件的绝对路径。
+本次仅发布 Windows x64 版。测试脚本需要 Python 3.11+。指定已有解释器时将环境变量 `SPANFLOW_PYTHON` 设为可执行文件的绝对路径。
 
 ## 九个子命令
 
